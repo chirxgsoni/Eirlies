@@ -1,0 +1,5 @@
+{
+  "name": "Anistropic Discord Bot Console",
+  "description": "Node.js Discord interactions server and management console for Anistropic Bot featuring Anti-Nuke, AutoMod homoglyph filtering, Join-to-Create Voice Master, Ticket Panels, Embed Builder, Auto-Responders, and UPI/LTC payment profiles.",
+  "requestFramePermissions": []
+}
